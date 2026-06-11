@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apple Indonesia</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header" role="banner">
+      <nav class="nav">
+        <ul class="nav-list" role="list">
+          <li class="nav-item nav-item--logo">
+            <a href="#beranda" class="nav-link nav-link--logo">
+              <img
+                src="images/apple.png"
+                alt=""
+                class="nav-icon-img nav-icon-img--logo"
+                loading="lazy"
+              />
+            </a>
+          </li>
+
+          <li class="nav-item nav-item--main">
+            <a href="#mac" class="nav-link">Mac</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#ipad" class="nav-link">iPad</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#iphone" class="nav-link">iPhone</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#watch" class="nav-link">Watch</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#airpods" class="nav-link">AirPods</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#beranda" class="nav-link">TV &amp; Rumah</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#beranda" class="nav-link">Hiburan</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#dukungan" class="nav-link">Dukungan</a>
+          </li>
+          <li class="nav-item nav-item--main">
+            <a href="#beli" class="nav-link">Tempat Membeli</a>
+          </li>
+
+          <li class="nav-item nav-item--icon">
+            <a href="#cari" class="nav-link nav-link--icon">
+              <img
+                src="images/search.png"
+                alt=""
+                class="nav-icon-img"
+                loading="lazy"
+              />
+            </a>
+          </li>
+
+          <li class="nav-item nav-item--hamburger" aria-hidden="true">
+            <span class="nav-link nav-link--icon">
+              <img
+                src="images/hamburger.png"
+                alt=""
+                class="nav-icon-img"
+                loading="lazy"
+              />
+            </span>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="beranda">
+      <!-- Hero 1 - WDC26 -->
+      <section class="panel panel--dark panel--fullvh">
+        <div class="panel__content panel__content--center">
+          <img
+            src="images/hero_wwdc.jpeg"
+            alt=""
+            class="panel__hero-img"
+            loading="lazy"
+          />
+          <h2 id="wdc-title" class="panel__title1 panel__title--light">
+            Temukan semua<br />yang diumumkan di acara ini.
+          </h2>
+          <nav class="cta-group" aria-label="Tautan WDC26">
+            <a href="#wdc" class="btn btn--link-light"
+              >Tonton keynote di situs AS kami &rsaquo;</a
+            >
+          </nav>
+        </div>
+      </section>
+
+      <!-- Hero 2 - MacBook Air -->
+      <section class="panel panel--blue-light">
+        <div class="panel__content panel__content--center">
+          <h2 id="mba-title" class="panel__title2">MacBook Air</h2>
+          <p class="panel__sub1">Kini bertenaga super berkat M5.</p>
+          <nav class="cta-group" aria-label="Tautan MacBook Air">
+            <a href="#mac" class="btn btn--primary">Selengkapnya</a>
+            <a href="#beli" class="btn btn--ghost-blue">Beli</a>
+          </nav>
+        </div>
+        <img
+          src="images/hero_macbook_air_m5.jpeg"
+          class="panel__figure panel__figure--tall"
+          alt=""
+          loading="lazy"
+        />
+      </section>
+
+      <!-- Hero 3 - iPhone -->
+      <section class="panel panel--white">
+        <div class="panel__content panel__content--center">
+          <h2 id="iphone-title" class="panel__title3">iPhone</h2>
+          <p class="panel__sub1">Sambut iPhone generasi terbaru.</p>
+          <nav class="cta-group" aria-label="Tautan iPhone">
+            <a href="#iphone" class="btn btn--primary">Selengkapnya</a>
+            <a href="#beli" class="btn btn--ghost-blue">Beli iPhone</a>
+          </nav>
+        </div>
+        <img
+          src="images/hero_iphone_family.jpeg"
+          class="panel__figure panel__figure--tall"
+          alt=""
+          loading="lazy"
+        />
+      </section>
+
+      <!-- Grid 2 - iPad Air + MacBook Pro -->
+      <section class="grid-2">
+        <!-- iPad Air -->
+        <article class="panel panel--blue-pale">
+          <div class="panel__content panel__content--center">
+            <h2 id="ipad-air-title" class="panel__title4">
+              iPad <em class="panel__title-italic">air</em>
+            </h2>
+            <p class="panel__sub2">Kini bertenaga super berkat M4.</p>
+            <nav class="cta-group" aria-label="Tautan iPad Air">
+              <a href="#ipad" class="btn btn--primary">Selengkapnya</a>
+              <a href="#beli" class="btn btn--ghost-blue">Beli</a>
+            </nav>
+          </div>
+          <img
+            src="images/grid_ipad_air_m4.jpeg"
+            class="panel__figure panel__figure--mid"
+            alt=""
+            loading="lazy"
+          />
+        </article>
+
+        <!-- MacBook Pro -->
+        <article class="panel panel--dark" aria-labelledby="mbp-title">
+          <div class="panel__content panel__content--center">
+            <h2 id="mbp-title" class="panel__title5 panel__title--light">
+              MacBook Pro
+            </h2>
+            <p class="panel__sub3">Kini dengan M5, M5 Pro, dan M5 Max</p>
+            <nav class="cta-group" aria-label="Tautan MacBook Pro">
+              <a href="#mac" class="btn btn--primary">Selengkapnya</a>
+              <a href="#beli" class="btn btn--ghost-light">Beli</a>
+            </nav>
+          </div>
+          <img
+            src="images/grid_macbook_pro.jpeg"
+            class="panel__figure panel__figure--mid"
+            alt=""
+            loading="lazy"
+          />
+        </article>
+      </section>
+
+      <!-- Grid 2 - Apple untuk Kuliah + MacBook Neo -->
+      <section class="grid-2">
+        <!-- Apple untuk Kuliah -->
+        <article class="panel panel--soft">
+          <div class="panel__content panel__content--center">
+            <h2 id="kuliah-title" class="panel__title6">Apple untuk Kuliah</h2>
+            <p class="panel__sub2">Mac dan iPad. Juara di segala bidang.</p>
+            <nav class="cta-group" aria-label="Tautan Apple untuk Kuliah">
+              <a href="#edu" class="btn btn--primary">Selengkapnya</a>
+            </nav>
+          </div>
+          <img
+            src="images/grid_apple_kuliah.jpeg"
+            class="panel__figure panel__figure--mid"
+            alt=""
+            loading="lazy"
+          />
+        </article>
+
+        <!-- MacBook Neo -->
+        <article class="panel panel--soft">
+          <div class="panel__content panel__content--center">
+            <h2 id="mbn-title" class="panel__title7">MacBook Neo</h2>
+            <p class="panel__sub2">Mac keren. Harga mengejutkan.</p>
+            <nav class="cta-group" aria-label="Tautan MacBook Neo">
+              <a href="#mac" class="btn btn--primary">Selengkapnya</a>
+              <a href="#beli" class="btn btn--ghost-blue">Beli</a>
+            </nav>
+          </div>
+          <img
+            src="images/grid_macbook_neo.jpeg"
+            class="panel__figure panel__figure--mid"
+            alt=""
+            loading="lazy"
+          />
+        </article>
+      </section>
+
+      <!-- Grid 2 - AirPods Pro 3 + Apple Watch Series 11 -->
+      <section class="grid-2">
+        <!-- AirPods Pro 3 -->
+        <article class="panel panel--soft">
+          <div class="panel__content panel__content--center">
+            <h2 id="airpods-title" class="panel__title6">AirPods Pro 3</h2>
+            <p class="panel__sub2">
+              Peredam Kebisingan Aktif dalam telinga,<br />terbaik di dunia.
+            </p>
+            <nav class="cta-group" aria-label="Tautan AirPods Pro 3">
+              <a href="#airpods" class="btn btn--primary">Selengkapnya</a>
+              <a href="#beli" class="btn btn--ghost-blue">Beli</a>
+            </nav>
+          </div>
+          <img
+            src="images/grid_airpods_pro_3.jpeg"
+            class="panel__figure panel__figure--mid"
+            alt=""
+            loading="lazy"
+          />
+        </article>
+
+        <!-- Apple Watch Series 11 -->
+        <article class="panel panel--soft">
+          <div class="panel__content panel__content--center">
+            <h2 id="watch-title" class="panel__title1 panel__title--watch">
+              <span class="watch-title-text"
+                >WATCH <span class="watch-series">SERIES 11</span></span
+              >
+            </h2>
+            <p class="panel__sub2">Tepat untuk memantau kesehatan Anda.</p>
+            <nav class="cta-group" aria-label="Tautan Apple Watch Series 11">
+              <a href="#watch" class="btn btn--primary">Selengkapnya</a>
+              <a href="#beli" class="btn btn--ghost-blue">Beli</a>
+            </nav>
+          </div>
+          <img
+            src="images/grid_apple_watch_series_11.jpeg"
+            class="panel__figure panel__figure--mid"
+            alt=""
+            loading="lazy"
+          />
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <!-- Catatan layanan -->
+      <div class="footer__notes">
+        <p class="footer__note">Langganan diperlukan untuk Apple TV.</p>
+        <p class="footer__note">
+          Fitur dapat berubah sewaktu-waktu. Beberapa fitur, aplikasi, dan
+          layanan mungkin tersedia tidak di semua wilayah atau dalam semua
+          bahasa.
+        </p>
+      </div>
+
+      <hr class="footer__rule" />
+
+      <!-- Grid tautan 4 kolom -->
+      <nav class="footer__grid" aria-label="Tautan situs Apple">
+        <!-- Kolom 1: Belanja dan Belajar + Dompet Apple -->
+        <section class="footer__col" aria-labelledby="ft-belanja">
+          <h3 id="ft-belanja" class="footer__heading">Belanja dan Belajar</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#mac">Mac</a></li>
+            <li><a href="#ipad">iPad</a></li>
+            <li><a href="#iphone">iPhone</a></li>
+            <li><a href="#watch">Watch</a></li>
+            <li><a href="#airpods">AirPods</a></li>
+            <li><a href="#beranda">TV &amp; Rumah</a></li>
+            <li><a href="#airtag">AirTag</a></li>
+          </ul>
+          <h3 class="footer__heading footer__heading--mt">Dompet Apple</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#dompet">Dompet</a></li>
+          </ul>
+        </section>
+
+        <!-- Kolom 2: Akun + Hiburan -->
+        <section class="footer__col">
+          <h3 id="ft-akun" class="footer__heading">Akun</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#akun">Kelola Akun Apple Anda</a></li>
+            <li><a href="#icloud">iCloud.com</a></li>
+          </ul>
+          <h3 class="footer__heading footer__heading--mt">Hiburan</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#one">Apple One</a></li>
+            <li><a href="#tvplus">Apple TV</a></li>
+            <li><a href="#music">Apple Music</a></li>
+            <li><a href="#arcade">Apple Arcade</a></li>
+            <li><a href="#fitness">Apple Fitness+</a></li>
+            <li><a href="#podcasts">Apple Podcasts</a></li>
+            <li><a href="#books">Apple Books</a></li>
+            <li><a href="#appstore">App Store</a></li>
+          </ul>
+        </section>
+
+        <!-- Kolom 3: Untuk Bisnis + Untuk Pendidikan -->
+        <section class="footer__col">
+          <h3 id="ft-bisnis" class="footer__heading">Untuk Bisnis</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#bisnis">Apple dan Bisnis</a></li>
+          </ul>
+          <h3 class="footer__heading footer__heading--mt">Untuk Pendidikan</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#edu">Apple dan Pendidikan</a></li>
+          </ul>
+        </section>
+
+        <!-- Kolom 4: Nilai-nilai Apple + Tentang Apple -->
+        <section class="footer__col">
+          <h3 id="ft-nilai" class="footer__heading">Nilai-nilai Apple</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#a11y">Aksesibilitas</a></li>
+            <li><a href="#pendidikan">Pendidikan</a></li>
+            <li><a href="#env">Lingkungan</a></li>
+            <li><a href="#privasi">Privasi</a></li>
+            <li><a href="#rantai">Inovasi Rantai Pasok</a></li>
+          </ul>
+          <h3 class="footer__heading footer__heading--mt">Tentang Apple</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="#news">Newsroom</a></li>
+            <li><a href="#leadership">Kepemimpinan Apple</a></li>
+            <li><a href="#inv">Investor</a></li>
+            <li><a href="#etika">Etika &amp; Kepatuhan</a></li>
+            <li><a href="#acara">Acara</a></li>
+            <li><a href="#hub">Hubungi Apple</a></li>
+          </ul>
+        </section>
+      </nav>
+
+      <p class="footer__find">
+        <a href="#retail" class="footer__find-link">Temukan retailer</a>
+        di dekat Anda.
+      </p>
+
+      <hr class="footer__rule" />
+
+      <!-- Legal & hak cipta -->
+      <div class="footer__legal">
+        <span
+          >Hak cipta &copy; 2026 Apple Inc. Seluruh hak cipta dilindungi
+          undang-undang.</span
+        >
+        <span class="footer__legal-links">
+          <a href="#privacy">Kebijakan Privasi</a>
+          <span aria-hidden="true">|</span>
+          <a href="#tos">Ketentuan Penggunaan</a>
+          <span aria-hidden="true">|</span>
+          <a href="#legal">Legal</a>
+          <span aria-hidden="true">|</span>
+          <a href="#sitemap">Peta Situs</a>
+        </span>
+        <span>Indonesia</span>
+      </div>
+    </footer>
+  </body>
+</html>
